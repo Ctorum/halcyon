@@ -1,0 +1,19 @@
+# Teclas do Halcyon. Várias teclas por ação, separadas por vírgula. Apague o arquivo para voltar ao padrão.
+# Nomes: A-Z, 0-9, Space, Enter, Tab, ShiftLeft, ShiftRight, ControlLeft, AltLeft, ArrowUp/Down/Left/Right, F1-F12
+cima = W, ArrowUp
+baixo = S, ArrowDown
+esquerda = A, ArrowLeft
+direita = D, ArrowRight
+dash = Space, ShiftLeft
+ataque = O
+# habilidades 1 a 10 (o 10 é a tecla 0). Hoje: 1 imbuir a katana de luz, 2 pilar de luz
+habilidade1 = 1
+habilidade2 = 2
+habilidade3 = 3
+habilidade4 = 4
+habilidade5 = 5
+habilidade6 = 6
+habilidade7 = 7
+habilidade8 = 8
+habilidade9 = 9
+habilidade10 = 0
